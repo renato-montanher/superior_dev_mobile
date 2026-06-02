@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://d2pmbjq7pv3v1"]
+
+[ext_resource type="Script" uid="uid://mvlcautgpy0t" path="res://11_itens_coletáveis/fase_1.gd" id="1_4uy5b"]
+[ext_resource type="Texture2D" uid="uid://clnvblwg3bidf" path="res://11_itens_coletáveis/grass.png" id="2_kdmho"]
+[ext_resource type="PackedScene" uid="uid://besm3wj00oieu" path="res://11_itens_coletáveis/Coin.tscn" id="3_uvlwi"]
+[ext_resource type="PackedScene" uid="uid://csygpepu8ntpd" path="res://9_top_down/Player_Area2d/Player.tscn" id="4_72adm"]
+
+[node name="Fase1" type="Node2D" unique_id=928750893]
+script = ExtResource("1_4uy5b")
+coin_scene = ExtResource("3_uvlwi")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1773687559]
+offset_right = 1147.0
+offset_bottom = 647.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("2_kdmho")
+stretch_mode = 1
+
+[node name="GameTimer" type="Timer" parent="." unique_id=472897070]
+
+[node name="Player" parent="." unique_id=1487020695 instance=ExtResource("4_72adm")]

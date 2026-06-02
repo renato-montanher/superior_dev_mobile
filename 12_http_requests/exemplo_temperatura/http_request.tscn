@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://tav730g2rxor"]
+
+[ext_resource type="Script" uid="uid://cwgwr8j2kvrxj" path="res://12_http_requests/exemplo_temperatura/http_request.gd" id="1_ni3yx"]
+
+[node name="8_HttpRequest" type="Node2D" unique_id=152947511]
+script = ExtResource("1_ni3yx")
+
+[node name="HTTPRequest" type="HTTPRequest" parent="." unique_id=317863079]
+
+[node name="LabelTemperatura" type="Label" parent="." unique_id=1010519025]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 50
+text = "ola"
+
+[node name="BotaoBuscar" type="Button" parent="." unique_id=287727767]
+offset_left = 376.0
+offset_top = 343.0
+offset_right = 606.0
+offset_bottom = 450.0
+theme_override_font_sizes/font_size = 50
+text = "ola
+"

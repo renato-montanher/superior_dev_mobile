@@ -1,0 +1,43 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="aulas2026"
+run/main_scene="uid://jrvowvhlh02m"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.svg"
+
+[display]
+
+window/stretch/mode="canvas_items"
+
+[file_customization]
+
+folder_colors={
+"res://11_itens_coletáveis/": "yellow",
+"res://12_http_requests/": "green",
+"res://8_nine_slice/": "red",
+"res://9_2_top_down/": "blue",
+"res://9_top_down/": "orange"
+}
+
+[global_group]
+
+coins="grupo para representar objetos do tipo moeda"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+rendering_device/driver.windows="d3d12"
